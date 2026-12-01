@@ -81,7 +81,6 @@ try {
 		'mode' => 'payment',
 		'success_url' => $base_url."index.php?section=list&msg=13",
 		'cancel_url' => $base_url."index.php?section=pay&msg=14",
-		'payment_method_types[0]' => 'card',
 		'client_reference_id' => (string) $uid,
 		'line_items[0][price_data][currency]' => $currency_code,
 		'line_items[0][price_data][unit_amount]' => $amount_minor,
