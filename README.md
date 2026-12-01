@@ -31,7 +31,7 @@ The biggest challenges of organizing a homebrewing competition is knowing who ha
 - 20+ data export options.
 - Custom modules for information/functionality unique to your competition.
 
-Stripe Checkout is configured under Site Preferences → Currency and Payment Preferences. Add a Stripe secret API key and a webhook signing secret, then configure the shown webhook URL in Stripe for the `checkout.session.completed` event. Stripe confirms entry payments through the signed webhook and charges the entry balance without the PayPal-specific processing-fee surcharge.
+Stripe Checkout is configured under Site Preferences → Currency and Payment Preferences. Add a Stripe secret API key with "write" permission for the "Checkout Sessions" resource, and a webhook signing secret, then configure the shown webhook URL in Stripe with the `checkout.session.completed` event. Stripe confirms entry payments through the signed webhook and charges the entry balance without the PayPal-specific processing-fee surcharge.
 
 The best part: **BCOE&M is free and open-source**. Hundreds of competitions around the world have utilized BCOE&M since its [first release](https://info.brewingcompetitions.com/#release-notes) back in 2009.
 

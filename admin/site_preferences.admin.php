@@ -2576,7 +2576,7 @@ if ((strpos($section, "step") === FALSE) && ($row_style_type)) {
             <input class="form-control" id="prefsStripeSecretKey" name="prefsStripeSecretKey" type="password" value="" autocomplete="new-password" placeholder="Leave blank to keep the saved key">
             <div class="help-block">
                 <?php if (!empty($row_prefs['prefsStripeSecretKey'])) echo "A secret API key is saved. "; else echo "No secret API key is saved. "; ?>
-                Get the key from <a class="hide-loader" href="https://dashboard.stripe.com/apikeys" target="_blank" rel="noopener noreferrer">Stripe API keys</a>. Use a test key while testing and a live key for production.
+                Get the key from <a class="hide-loader" href="https://dashboard.stripe.com/apikeys" target="_blank" rel="noopener noreferrer">Stripe API keys</a>. Use a test key while testing and a live key for production. The key must be configured with "write" permission for the Checkout Sessions resource.
             </div>
         </div>
     </div>
